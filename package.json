@@ -1,0 +1,12 @@
+{
+  "name": "dg-shadow-filler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Throwaway app: writes a large file to the writable layer on boot to test the disk-guard. Delete after use.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
